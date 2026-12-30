@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:45:14.475Z",
+ "updated": "2026-12-30T06:43:59.297Z",
  "thresholds": {
   "heavyCm": 30,
   "notableCm": 15,
   "hours": 72
  },
- "binsStart": "2026-12-29T23:00Z",
+ "binsStart": "2026-12-30T06:00Z",
  "sources": [
   {
    "name": "Open-Meteo",
@@ -27,25 +27,23 @@
    "units": "in",
    "region": "North America",
    "level": "notable",
-   "snow72cm": 15,
+   "snow72cm": 25,
    "place": "Turnagain Pass",
    "bins": [
-    0.3,
     0.2,
     0.8,
-    1.9,
-    1.8,
+    2.5,
     1.1,
-    1.5,
+    0.8,
+    1.9,
+    0.4,
     0.1,
     0,
-    0,
-    1.8,
-    6.3
+    1.3,
+    8.6,
+    6.9
    ],
-   "snowingAt": [
-    "Turnagain Pass"
-   ],
+   "snowingAt": [],
    "alerts": [],
    "recentCm": 2.5
   },
@@ -57,7 +55,9 @@
    "snow72cm": null,
    "place": null,
    "bins": null,
-   "snowingAt": [],
+   "snowingAt": [
+    "Thompson Pass"
+   ],
    "alerts": [
     {
      "event": "Blizzard Warning",
@@ -73,56 +73,55 @@
    "units": "in",
    "region": "North America",
    "level": "notable",
-   "snow72cm": 20,
+   "snow72cm": 25,
    "place": "Mt Baker",
    "bins": [
-    2.5,
-    7.7,
-    1.3,
-    0.3,
-    4.3,
-    6,
-    0.5,
+    8.4,
+    0.9,
+    1.9,
+    4.8,
+    5,
+    2.3,
     0,
     0,
     0,
     0,
+    0.1,
     0
    ],
    "snowingAt": [
+    "Mt Baker",
     "Stevens Pass",
     "Paradise",
     "Mt Hood"
    ],
    "alerts": [],
-   "recentCm": 15
+   "recentCm": 12.5
   },
   "https://www.coavalanche.org/": {
    "name": "Central Oregon Avalanche Center",
    "units": "in",
    "region": "North America",
    "level": "notable",
-   "snow72cm": 30,
+   "snow72cm": 25,
    "place": "Mt Bachelor",
    "bins": [
-    5.6,
-    2.1,
-    2.7,
-    7.1,
-    4.6,
-    3.1,
-    3.1,
-    0.3,
-    0.3,
-    0.1,
+    0.6,
+    2.2,
+    5.9,
+    4.3,
+    3.9,
+    3.6,
+    1.9,
+    0.9,
+    1.1,
+    0,
     0,
     0
    ],
-   "snowingAt": [
-    "Mt Bachelor"
-   ],
+   "snowingAt": [],
    "alerts": [],
-   "recentCm": 10
+   "recentCm": 7.5
   },
   "https://www.wallowaavalanchecenter.org/": {
    "name": "Wallowa Avalanche Center",
@@ -132,41 +131,43 @@
    "snow72cm": 20,
    "place": "Wallowa Mountains",
    "bins": [
-    1.6,
-    9.4,
-    5.8,
-    2.6,
+    7.4,
+    5.4,
+    2.3,
+    1.5,
+    0,
+    0,
+    0.1,
+    0.6,
     0.3,
     0,
-    0.3,
-    0.8,
-    0.1,
-    0.4,
-    0.2,
+    0,
     0
    ],
-   "snowingAt": [],
+   "snowingAt": [
+    "Wallowa Mountains"
+   ],
    "alerts": [],
-   "recentCm": 7.5
+   "recentCm": 2.5
   },
   "https://www.shastaavalanche.org/": {
    "name": "Mount Shasta Avalanche Center",
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 90,
+   "snow72cm": 70,
    "place": "Mt Shasta",
    "bins": [
-    38.4,
-    12.8,
-    16.9,
+    22.4,
+    21.3,
+    5.2,
     1.8,
-    2.7,
-    2.7,
-    4,
-    7.6,
-    1,
+    6,
+    6.6,
+    7,
     0.3,
+    1,
+    0.5,
     0,
     0
    ],
@@ -181,28 +182,28 @@
      "link": "https://forecast.weather.gov/MapClick.php?lat=41.36&lon=-122.2"
     }
    ],
-   "recentCm": 60
+   "recentCm": 90
   },
   "https://www.sierraavalanchecenter.org/": {
    "name": "Sierra Avalanche Center",
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 165,
+   "snow72cm": 120,
    "place": "Carson Pass",
    "bins": [
-    13,
-    30.9,
-    10.5,
-    28,
-    14.3,
-    20.4,
-    6.2,
-    9.7,
-    11.6,
-    1.8,
-    9.6,
-    8.8
+    24.4,
+    22.7,
+    18,
+    20.9,
+    14.8,
+    8.3,
+    5.6,
+    5.1,
+    0,
+    0,
+    0,
+    0.3
    ],
    "snowingAt": [
     "Donner Summit",
@@ -216,28 +217,28 @@
      "link": "https://forecast.weather.gov/MapClick.php?lat=39.32&lon=-120.33"
     }
    ],
-   "recentCm": 20
+   "recentCm": 40
   },
   "https://www.bridgeportavalanchecenter.org/": {
    "name": "Bridgeport Avalanche Center",
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 160,
+   "snow72cm": 110,
    "place": "Sonora Pass",
    "bins": [
-    7.4,
-    22.7,
     22.9,
-    26.5,
-    23.2,
-    9.6,
-    8.4,
-    6.5,
-    9.7,
-    4.2,
+    27.2,
+    8.7,
+    14.3,
     10.9,
-    6.9
+    9.3,
+    8.2,
+    9.1,
+    0.3,
+    0,
+    0,
+    0.5
    ],
    "snowingAt": [
     "Sonora Pass"
@@ -257,21 +258,21 @@
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 190,
+   "snow72cm": 150,
    "place": "Mammoth Lakes",
    "bins": [
-    10.4,
-    23.4,
-    23.8,
-    14.3,
-    31.9,
-    24.2,
-    16.1,
+    19.8,
+    15.4,
+    30,
+    26,
+    16.7,
+    15.7,
     9.8,
-    9.7,
-    9.2,
-    13.3,
-    4.8
+    10.7,
+    2.1,
+    0.3,
+    0.2,
+    2.5
    ],
    "snowingAt": [
     "Mammoth Lakes"
@@ -286,78 +287,30 @@
    ],
    "recentCm": 20
   },
-  "https://www.idahopanhandleavalanche.org/": {
-   "name": "Idaho Panhandle Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "level": "notable",
-   "snow72cm": 15,
-   "place": "Selkirks",
-   "bins": [
-    0,
-    2.9,
-    8.4,
-    3,
-    1.1,
-    0,
-    0,
-    0,
-    0.3,
-    0.4,
-    0,
-    0
-   ],
-   "snowingAt": [],
-   "alerts": [],
-   "recentCm": 5
-  },
-  "https://payetteavalanche.org/": {
-   "name": "Payette Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "level": "notable",
-   "snow72cm": 20,
-   "place": "McCall",
-   "bins": [
-    0,
-    4.3,
-    7.3,
-    3.8,
-    0,
-    0,
-    1.8,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "snowingAt": [],
-   "alerts": [],
-   "recentCm": 10
-  },
   "https://www.sawtoothavalanche.com/": {
    "name": "Sawtooth Avalanche Center",
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 35,
+   "snow72cm": 30,
    "place": "Galena Summit",
    "bins": [
-    0,
-    5.5,
-    11.6,
-    8.1,
-    5.9,
-    0.6,
-    3.4,
-    0.6,
-    0,
-    0.2,
+    5.1,
+    9.2,
+    6.3,
+    5.8,
+    2.8,
+    1.1,
     0.3,
-    0.3
+    0,
+    1.3,
+    0.4,
+    0,
+    0
    ],
-   "snowingAt": [],
+   "snowingAt": [
+    "Galena Summit"
+   ],
    "alerts": [
     {
      "event": "Winter Storm Watch",
@@ -372,16 +325,29 @@
      "link": "https://forecast.weather.gov/MapClick.php?lat=43.87&lon=-114.71"
     }
    ],
-   "recentCm": 17.5
+   "recentCm": 5
   },
   "https://www.mtavalanche.com/": {
    "name": "Gallatin NF Avalanche Center",
    "units": "in",
    "region": "North America",
-   "level": null,
-   "snow72cm": null,
-   "place": null,
-   "bins": null,
+   "level": "notable",
+   "snow72cm": 20,
+   "place": "Cooke City",
+   "bins": [
+    0,
+    0,
+    1.9,
+    3,
+    3,
+    3.8,
+    1.4,
+    0.1,
+    0,
+    0.7,
+    1.7,
+    4.5
+   ],
    "snowingAt": [],
    "alerts": [
     {
@@ -398,21 +364,21 @@
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 30,
+   "snow72cm": 35,
    "place": "Teton Pass",
    "bins": [
     0,
+    3.4,
+    7,
+    3.4,
+    7.3,
+    3,
+    1.1,
     0.1,
-    4.9,
-    6.8,
-    6.8,
-    4.5,
     1.8,
-    2.8,
-    0.2,
-    0,
-    0.1,
-    2.2
+    4.1,
+    4.9,
+    0.8
    ],
    "snowingAt": [],
    "alerts": [
@@ -430,21 +396,21 @@
    "units": "in",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 70,
+   "snow72cm": 55,
    "place": "Alta",
    "bins": [
+    1.1,
+    2.2,
     0,
-    2.5,
-    3.7,
-    6.6,
-    3.5,
-    16.5,
-    13.2,
-    7.3,
-    9.5,
+    0,
     5.3,
+    21.1,
+    10,
+    8.3,
     1.8,
-    2.2
+    0.7,
+    3,
+    0.6
    ],
    "snowingAt": [],
    "alerts": [],
@@ -455,24 +421,27 @@
    "units": "cm",
    "region": "North America",
    "level": "heavy",
-   "snow72cm": 35,
+   "snow72cm": 30,
    "place": "Vancouver Island",
    "bins": [
-    11.9,
-    1.1,
-    0.9,
+    0.5,
     0,
-    3.5,
-    5.9,
-    2,
+    0.7,
+    4.3,
+    5.6,
+    9.8,
+    4.6,
+    0.3,
     0.4,
-    1.5,
-    1.5,
-    3.4,
-    5.2
+    0.4,
+    2.5,
+    1.8
    ],
    "snowingAt": [
-    "Vancouver Island"
+    "North Shore",
+    "Whistler",
+    "Terrace",
+    "Smithers"
    ],
    "alerts": [],
    "recentCm": 67.5
@@ -482,21 +451,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "heavy",
-   "snow72cm": 65,
-   "place": "Vanoise",
+   "snow72cm": 75,
+   "place": "Chamonix",
    "bins": [
     0,
     0,
-    0,
-    0.4,
-    5.9,
-    5.9,
-    4.6,
-    6.4,
-    6,
-    1.2,
-    10.9,
-    25.3
+    0.7,
+    8.7,
+    8.5,
+    6.2,
+    7.4,
+    4.5,
+    0.1,
+    9.7,
+    16.2,
+    10.4
    ],
    "snowingAt": [],
    "alerts": [],
@@ -506,22 +475,22 @@
    "name": "SLF Swiss Avalanche Bulletin",
    "units": "cm",
    "region": "Europe",
-   "level": "notable",
-   "snow72cm": 30,
+   "level": "heavy",
+   "snow72cm": 40,
    "place": "Engelberg",
    "bins": [
     0,
     0,
     0,
-    0,
-    0.9,
+    3.1,
+    5.2,
+    5.8,
+    2.8,
     3.8,
-    6.1,
-    1,
-    3.4,
-    0.8,
-    2.7,
-    9.1
+    0.3,
+    4.8,
+    9.6,
+    6.4
    ],
    "snowingAt": [],
    "alerts": [],
@@ -532,21 +501,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "notable",
-   "snow72cm": 20,
+   "snow72cm": 15,
    "place": "St Anton",
    "bins": [
     0,
     0,
     0,
     0,
+    1.5,
+    4.7,
+    0.4,
+    0.6,
     0,
-    2.8,
-    8.8,
-    1.1,
-    0.2,
-    0.3,
-    0,
-    4.9
+    0.1,
+    5.7,
+    3.6
    ],
    "snowingAt": [],
    "alerts": [],
@@ -563,15 +532,15 @@
     0,
     0,
     0,
-    0,
-    0,
-    4.2,
-    10.4,
-    2.4,
-    0.5,
-    0.4,
-    0,
-    5.7
+    1,
+    3.9,
+    6.2,
+    1.1,
+    1,
+    0.1,
+    0.1,
+    7.4,
+    6.4
    ],
    "snowingAt": [],
    "alerts": [],
@@ -582,21 +551,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "notable",
-   "snow72cm": 20,
+   "snow72cm": 15,
    "place": "Gastein",
    "bins": [
     0,
     0,
     0,
+    0.7,
+    1.3,
+    5.2,
+    7.5,
+    0.4,
     0,
-    0.8,
-    0.8,
-    5.5,
-    8.1,
-    1.6,
     0,
-    0,
-    1.3
+    1.5,
+    0.4
    ],
    "snowingAt": [],
    "alerts": [],
@@ -607,21 +576,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "notable",
-   "snow72cm": 30,
+   "snow72cm": 20,
    "place": "Nassfeld",
    "bins": [
     0,
     0,
     0,
+    0.6,
+    7.7,
+    4.3,
     0,
-    2.2,
-    8.3,
-    7.9,
-    2.1,
-    6.3,
+    1.7,
     0,
     0,
-    2.5
+    3.4,
+    1.1
    ],
    "snowingAt": [],
    "alerts": [],
@@ -632,21 +601,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "heavy",
-   "snow72cm": 40,
+   "snow72cm": 50,
    "place": "Courmayeur",
    "bins": [
     0,
     0,
-    0,
-    0.7,
-    6.7,
-    3.6,
-    4.1,
-    1.6,
-    2.6,
+    1.4,
+    6.2,
+    2.5,
+    0.3,
+    3.1,
+    0.8,
     0.6,
-    8.5,
-    11.3
+    12.3,
+    12.5,
+    8.8
    ],
    "snowingAt": [],
    "alerts": [],
@@ -657,21 +626,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "notable",
-   "snow72cm": 20,
+   "snow72cm": 30,
    "place": "Allgäu",
    "bins": [
     0,
     0,
     0,
     0,
-    0,
-    3.6,
-    7.9,
-    1.2,
-    0.6,
+    6.5,
+    5.6,
     0.9,
+    0.7,
     0,
-    4.7
+    0.1,
+    6.8,
+    8.7
    ],
    "snowingAt": [],
    "alerts": [],
@@ -682,21 +651,21 @@
    "units": "cm",
    "region": "Europe",
    "level": "heavy",
-   "snow72cm": 45,
+   "snow72cm": 40,
    "place": "Julian Alps",
    "bins": [
     0,
     0,
     0,
+    1.7,
+    9.7,
+    9.1,
     0,
-    3.4,
-    8.5,
-    20.6,
-    4.4,
-    3.7,
-    1.6,
+    0.7,
     0,
-    4.3
+    0,
+    7,
+    9.9
    ],
    "snowingAt": [],
    "alerts": [],
@@ -707,64 +676,71 @@
    "units": "cm",
    "region": "Japan",
    "level": "heavy",
-   "snow72cm": 75,
+   "snow72cm": 115,
    "place": "Tateyama",
    "bins": [
     0,
     0,
     0,
     0,
-    0,
-    3.5,
-    9.3,
-    12.3,
-    22.5,
-    17.2,
-    6.6,
-    5.1
+    5.6,
+    10.2,
+    16,
+    25.4,
+    14.5,
+    9.9,
+    19.5,
+    16.2
    ],
    "snowingAt": [
-    "Taisetsu-Tokachi",
-    "Myoko",
-    "Kagura-Tanigawa"
+    "Taisetsu-Tokachi"
    ],
    "alerts": [],
-   "recentCm": 95
+   "recentCm": 85
   },
   "https://niseko.nadare.info/": {
    "name": "Niseko Avalanche Information",
    "units": "cm",
    "region": "Japan",
    "level": "notable",
-   "snow72cm": 25,
+   "snow72cm": 20,
    "place": "Niseko",
    "bins": [
-    0.8,
     0.4,
-    0.3,
-    0.2,
-    1.1,
-    4.5,
-    4.1,
-    1.9,
-    5.3,
+    0.1,
+    0.4,
+    1.6,
+    3.7,
+    3.4,
+    3,
+    3.4,
+    1.5,
     1.3,
-    2,
-    1
+    1.1,
+    2.5
    ],
    "snowingAt": [
     "Niseko"
    ],
    "alerts": [],
-   "recentCm": 10
+   "recentCm": 12.5
   }
  },
  "recent": {
+  "https://www.shastaavalanche.org/": {
+   "name": "Mount Shasta Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 90,
+   "place": "Mt Shasta",
+   "source": "model",
+   "resorts": []
+  },
   "https://nadare.jp/": {
    "name": "Japan Avalanche Network",
    "units": "cm",
    "region": "Japan",
-   "cm": 95,
+   "cm": 85,
    "place": "Tateyama",
    "source": "model",
    "resorts": []
@@ -779,22 +755,12 @@
    "resorts": [
     {
      "name": "Whistler Blackcomb",
-     "cm": 15,
+     "cm": 12.5,
      "source": "model",
      "featured": true
     },
     {
      "name": "Revelstoke Mountain",
-     "cm": 2.5,
-     "source": "model"
-    },
-    {
-     "name": "Red Mountain",
-     "cm": 2.5,
-     "source": "model"
-    },
-    {
-     "name": "Fernie Alpine",
      "cm": 2.5,
      "source": "model"
     },
@@ -819,7 +785,17 @@
      "source": "model"
     },
     {
+     "name": "Red Mountain",
+     "cm": 0,
+     "source": "model"
+    },
+    {
      "name": "Whitewater",
+     "cm": 0,
+     "source": "model"
+    },
+    {
+     "name": "Fernie Alpine",
      "cm": 0,
      "source": "model"
     },
@@ -829,15 +805,6 @@
      "source": "model"
     }
    ]
-  },
-  "https://www.shastaavalanche.org/": {
-   "name": "Mount Shasta Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 60,
-   "place": "Mt Shasta",
-   "source": "model",
-   "resorts": []
   },
   "https://www.mountwashingtonavalanchecenter.org/": {
    "name": "Mount Washington Avalanche Center",
@@ -857,6 +824,41 @@
    "source": "snotel",
    "resorts": []
   },
+  "https://www.sierraavalanchecenter.org/": {
+   "name": "Sierra Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 40,
+   "place": "Css Lab",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Sugar Bowl",
+     "cm": 40,
+     "station": "Css Lab",
+     "source": "snotel"
+    },
+    {
+     "name": "Palisades Tahoe",
+     "cm": 20,
+     "station": "Ward Creek #3",
+     "source": "snotel",
+     "featured": true
+    },
+    {
+     "name": "Kirkwood",
+     "cm": 17.5,
+     "station": "Carson Pass",
+     "source": "snotel"
+    },
+    {
+     "name": "Heavenly",
+     "cm": 5,
+     "station": "Heavenly Valley",
+     "source": "snotel"
+    }
+   ]
+  },
   "https://www.coastalakavalanche.org/": {
    "name": "Coastal Alaska Avalanche Center",
    "units": "in",
@@ -875,41 +877,6 @@
    "source": "snotel",
    "resorts": []
   },
-  "https://www.sierraavalanchecenter.org/": {
-   "name": "Sierra Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 20,
-   "place": "Lost Lakes",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Sugar Bowl",
-     "cm": 17.5,
-     "station": "Css Lab",
-     "source": "snotel"
-    },
-    {
-     "name": "Palisades Tahoe",
-     "cm": 10,
-     "station": "Palisades Tahoe",
-     "source": "snotel",
-     "featured": true
-    },
-    {
-     "name": "Kirkwood",
-     "cm": 10,
-     "station": "Carson Pass",
-     "source": "snotel"
-    },
-    {
-     "name": "Heavenly",
-     "cm": 5,
-     "station": "Heavenly Valley",
-     "source": "snotel"
-    }
-   ]
-  },
   "https://www.esavalanche.org/": {
    "name": "Eastern Sierra Avalanche Center",
    "units": "in",
@@ -926,24 +893,8 @@
     },
     {
      "name": "June Mountain",
-     "cm": 12.5,
+     "cm": 10,
      "source": "model"
-    }
-   ]
-  },
-  "https://www.sawtoothavalanche.com/": {
-   "name": "Sawtooth Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 17.5,
-   "place": "Chocolate Gulch",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Sun Valley",
-     "cm": 7.5,
-     "source": "model",
-     "featured": true
     }
    ]
   },
@@ -973,21 +924,15 @@
    "name": "Northwest Avalanche Center",
    "units": "in",
    "region": "North America",
-   "cm": 15,
-   "place": "Paradise",
+   "cm": 12.5,
+   "place": "Sawmill Ridge",
    "source": "snotel",
    "resorts": [
     {
      "name": "Mt Baker Ski Area",
-     "cm": 20,
+     "cm": 17.5,
      "source": "model",
      "featured": true
-    },
-    {
-     "name": "Stevens Pass",
-     "cm": 12.5,
-     "station": "Stevens Pass",
-     "source": "snotel"
     },
     {
      "name": "Crystal Mountain",
@@ -996,15 +941,21 @@
      "source": "snotel"
     },
     {
-     "name": "Snoqualmie Pass",
-     "cm": 7.5,
-     "station": "Olallie Meadows",
+     "name": "Mt Hood Meadows and Timberline",
+     "cm": 10,
+     "station": "Mt Hood Test Site",
      "source": "snotel"
     },
     {
-     "name": "Mt Hood Meadows and Timberline",
-     "cm": 7.5,
-     "station": "Mt Hood Test Site",
+     "name": "Stevens Pass",
+     "cm": 5,
+     "station": "Stevens Pass",
+     "source": "snotel"
+    },
+    {
+     "name": "Snoqualmie Pass",
+     "cm": 2.5,
+     "station": "Olallie Meadows",
      "source": "snotel"
     }
    ]
@@ -1032,74 +983,43 @@
     }
    ]
   },
+  "https://niseko.nadare.info/": {
+   "name": "Niseko Avalanche Information",
+   "units": "cm",
+   "region": "Japan",
+   "cm": 12.5,
+   "place": "Niseko",
+   "source": "model",
+   "resorts": []
+  },
   "https://www.coavalanche.org/": {
    "name": "Central Oregon Avalanche Center",
    "units": "in",
    "region": "North America",
-   "cm": 10,
+   "cm": 7.5,
    "place": "Irish Taylor",
    "source": "snotel",
    "resorts": [
     {
      "name": "Mt Bachelor",
-     "cm": 5,
+     "cm": 7.5,
      "source": "model",
      "featured": true
     }
    ]
-  },
-  "https://payetteavalanche.org/": {
-   "name": "Payette Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 10,
-   "place": "Secesh Summit",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Brundage",
-     "cm": 7.5,
-     "station": "Brundage Reservoir",
-     "source": "snotel",
-     "featured": true
-    },
-    {
-     "name": "Tamarack",
-     "cm": 7.5,
-     "source": "model"
-    }
-   ]
-  },
-  "https://niseko.nadare.info/": {
-   "name": "Niseko Avalanche Information",
-   "units": "cm",
-   "region": "Japan",
-   "cm": 10,
-   "place": "Niseko",
-   "source": "model",
-   "resorts": []
-  },
-  "https://www.wallowaavalanchecenter.org/": {
-   "name": "Wallowa Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 7.5,
-   "place": "Aneroid Lake #2",
-   "source": "snotel",
-   "resorts": []
   },
   "https://missoulaavalanche.org/": {
    "name": "West Central Montana Avalanche Center",
    "units": "in",
    "region": "North America",
    "cm": 7.5,
-   "place": "Lolo Pass",
+   "place": "Moose Creek",
    "source": "snotel",
    "resorts": [
     {
      "name": "Lost Trail",
      "cm": 7.5,
-     "station": "Saddle Mtn.",
+     "station": "Moose Creek",
      "source": "snotel"
     },
     {
@@ -1129,25 +1049,18 @@
    "source": "model",
    "resorts": []
   },
-  "https://www.idahopanhandleavalanche.org/": {
-   "name": "Idaho Panhandle Avalanche Center",
+  "https://www.sawtoothavalanche.com/": {
+   "name": "Sawtooth Avalanche Center",
    "units": "in",
    "region": "North America",
    "cm": 5,
-   "place": "Lookout",
+   "place": "Galena Summit",
    "source": "snotel",
    "resorts": [
     {
-     "name": "Lookout Pass",
-     "cm": 5,
-     "station": "Lookout",
-     "source": "snotel"
-    },
-    {
-     "name": "Schweitzer",
+     "name": "Sun Valley",
      "cm": 2.5,
-     "station": "Schweitzer Basin",
-     "source": "snotel",
+     "source": "model",
      "featured": true
     }
    ]
@@ -1191,12 +1104,95 @@
     }
    ]
   },
+  "https://taosavalanchecenter.org/": {
+   "name": "Taos Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 5,
+   "place": "Shuree",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Taos Ski Valley",
+     "cm": 2.5,
+     "station": "Taos Powderhorn",
+     "source": "snotel",
+     "featured": true
+    }
+   ]
+  },
+  "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/": {
+   "name": "SLF Swiss Avalanche Bulletin",
+   "units": "cm",
+   "region": "Europe",
+   "cm": 5,
+   "place": "Engelberg",
+   "source": "model",
+   "resorts": []
+  },
+  "https://lawinenwarndienst.bayern.de/": {
+   "name": "Bavarian Avalanche Warning Service",
+   "units": "cm",
+   "region": "Europe",
+   "cm": 5,
+   "place": "Zugspitze",
+   "source": "model",
+   "resorts": []
+  },
+  "https://www.cnfaic.org/": {
+   "name": "Chugach NF Avalanche Information Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 2.5,
+   "place": "Turnagain Pass",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Alyeska",
+     "cm": 0,
+     "station": "Mt. Alyeska",
+     "source": "snotel",
+     "featured": true
+    }
+   ]
+  },
+  "https://www.wallowaavalanchecenter.org/": {
+   "name": "Wallowa Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 2.5,
+   "place": "Aneroid Lake #2",
+   "source": "snotel",
+   "resorts": []
+  },
+  "https://payetteavalanche.org/": {
+   "name": "Payette Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 2.5,
+   "place": "Long Valley",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Tamarack",
+     "cm": 2.5,
+     "source": "model"
+    },
+    {
+     "name": "Brundage",
+     "cm": 0,
+     "station": "Brundage Reservoir",
+     "source": "snotel",
+     "featured": true
+    }
+   ]
+  },
   "https://avalanche.state.co.us/": {
    "name": "Colorado Avalanche Information Center",
    "units": "in",
    "region": "North America",
-   "cm": 5,
-   "place": "Middle Creek",
+   "cm": 2.5,
+   "place": "Middle Fork Camp",
    "source": "snotel",
    "resorts": [
     {
@@ -1244,74 +1240,6 @@
      "cm": 0,
      "station": "Alta Lakes",
      "source": "snotel"
-    }
-   ]
-  },
-  "https://taosavalanchecenter.org/": {
-   "name": "Taos Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 5,
-   "place": "Shuree",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Taos Ski Valley",
-     "cm": 2.5,
-     "station": "Taos Powderhorn",
-     "source": "snotel",
-     "featured": true
-    }
-   ]
-  },
-  "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/": {
-   "name": "SLF Swiss Avalanche Bulletin",
-   "units": "cm",
-   "region": "Europe",
-   "cm": 5,
-   "place": "Engelberg",
-   "source": "model",
-   "resorts": []
-  },
-  "https://lawinenwarndienst.bayern.de/": {
-   "name": "Bavarian Avalanche Warning Service",
-   "units": "cm",
-   "region": "Europe",
-   "cm": 5,
-   "place": "Zugspitze",
-   "source": "model",
-   "resorts": []
-  },
-  "https://www.cnfaic.org/": {
-   "name": "Chugach NF Avalanche Information Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 2.5,
-   "place": "Grandview",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Alyeska",
-     "cm": 0,
-     "station": "Mt. Alyeska",
-     "source": "snotel",
-     "featured": true
-    }
-   ]
-  },
-  "https://www.flatheadavalanche.org/": {
-   "name": "Flathead Avalanche Center",
-   "units": "in",
-   "region": "North America",
-   "cm": 2.5,
-   "place": "Pike Creek",
-   "source": "snotel",
-   "resorts": [
-    {
-     "name": "Whitefish Mountain",
-     "cm": 0,
-     "source": "model",
-     "featured": true
     }
    ]
   },
@@ -1402,6 +1330,45 @@
    "place": "Julian Alps",
    "source": "model",
    "resorts": []
+  },
+  "https://www.idahopanhandleavalanche.org/": {
+   "name": "Idaho Panhandle Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 0,
+   "place": "Schweitzer Basin",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Schweitzer",
+     "cm": 0,
+     "station": "Schweitzer Basin",
+     "source": "snotel",
+     "featured": true
+    },
+    {
+     "name": "Lookout Pass",
+     "cm": 0,
+     "station": "Lookout",
+     "source": "snotel"
+    }
+   ]
+  },
+  "https://www.flatheadavalanche.org/": {
+   "name": "Flathead Avalanche Center",
+   "units": "in",
+   "region": "North America",
+   "cm": 0,
+   "place": "Pike Creek",
+   "source": "snotel",
+   "resorts": [
+    {
+     "name": "Whitefish Mountain",
+     "cm": 0,
+     "source": "model",
+     "featured": true
+    }
+   ]
   }
  },
  "deepest": [
@@ -1411,7 +1378,7 @@
    "place": "Mammoth Lakes",
    "region": "North America",
    "units": "in",
-   "cm": 191
+   "cm": 149
   },
   {
    "href": "https://www.sierraavalanchecenter.org/",
@@ -1419,23 +1386,7 @@
    "place": "Carson Pass",
    "region": "North America",
    "units": "in",
-   "cm": 165
-  },
-  {
-   "href": "https://www.bridgeportavalanchecenter.org/",
-   "name": "Bridgeport Avalanche Center",
-   "place": "Sonora Pass",
-   "region": "North America",
-   "units": "in",
-   "cm": 159
-  },
-  {
-   "href": "https://www.shastaavalanche.org/",
-   "name": "Mount Shasta Avalanche Center",
-   "place": "Mt Shasta",
-   "region": "North America",
-   "units": "in",
-   "cm": 88
+   "cm": 120
   },
   {
    "href": "https://nadare.jp/",
@@ -1443,7 +1394,23 @@
    "place": "Tateyama",
    "region": "Japan",
    "units": "cm",
-   "cm": 77
+   "cm": 117
+  },
+  {
+   "href": "https://www.bridgeportavalanchecenter.org/",
+   "name": "Bridgeport Avalanche Center",
+   "place": "Sonora Pass",
+   "region": "North America",
+   "units": "in",
+   "cm": 111
+  },
+  {
+   "href": "https://meteofrance.com/meteo-montagne",
+   "name": "Météo-France (BERA)",
+   "place": "Chamonix",
+   "region": "Europe",
+   "units": "cm",
+   "cm": 73
   }
  ]
 }
